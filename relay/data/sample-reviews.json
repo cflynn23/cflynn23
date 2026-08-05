@@ -1,0 +1,352 @@
+[
+  {
+    "id": "r-001",
+    "author": "Marcus Bell",
+    "rating": 5,
+    "date": "2026-07-29",
+    "text": "Booked on a Tuesday, everything was sorted by Thursday. The team explained exactly what they were doing and what it would cost before starting. No surprises at all. Would use again without hesitation."
+  },
+  {
+    "id": "r-002",
+    "author": "Priya Raghavan",
+    "rating": 5,
+    "date": "2026-07-24",
+    "text": "Honestly the most organised business I've dealt with in years. I got a confirmation, a reminder the day before, and a follow-up afterwards to check I was happy. That's rare."
+  },
+  {
+    "id": "r-003",
+    "author": "Danielle Oyelaran",
+    "rating": 4,
+    "date": "2026-07-22",
+    "text": "Really good overall. Took slightly longer than the estimate but they kept me updated and the end result was exactly what I wanted. Fair price for the quality."
+  },
+  {
+    "id": "r-004",
+    "author": "Tom Whitfield",
+    "rating": 1,
+    "date": "2026-07-21",
+    "text": "Nobody showed up for my scheduled appointment and nobody called. I took a half day off work for this. When I rang to ask what happened I was told they'd 'try to fit me in next week'. Not good enough."
+  },
+  {
+    "id": "r-005",
+    "author": "Sarah Kimani",
+    "rating": 5,
+    "date": "2026-07-19",
+    "text": "Fantastic from start to finish. Clear pricing, friendly staff, and they finished ahead of schedule. I've already recommended them to two friends."
+  },
+  {
+    "id": "r-006",
+    "author": "Greg Palladino",
+    "rating": 2,
+    "date": "2026-07-17",
+    "text": "The work itself was fine but the final invoice was almost 40% higher than the quote I was given. There were extra charges nobody mentioned until the bill arrived. I would have said yes to most of them if I'd been asked first."
+  },
+  {
+    "id": "r-007",
+    "author": "Amelia Frost",
+    "rating": 5,
+    "date": "2026-07-15",
+    "text": "Went above and beyond. Noticed a small issue that wasn't part of the original job and fixed it at no charge. Genuinely felt like they cared about doing it properly."
+  },
+  {
+    "id": "r-008",
+    "author": "Ben Osgood",
+    "rating": 4,
+    "date": "2026-07-14",
+    "text": "Good service and a good result. The only thing I'd improve is the booking process, which took a couple of phone calls to sort out. Once I was in the diary everything ran smoothly."
+  },
+  {
+    "id": "r-009",
+    "author": "Farida Nasser",
+    "rating": 5,
+    "date": "2026-07-11",
+    "text": "Professional, punctual and tidy. They left the place cleaner than they found it. Communication was excellent throughout, I always knew what was happening and when."
+  },
+  {
+    "id": "r-010",
+    "author": "Colin Marsh",
+    "rating": 1,
+    "date": "2026-07-09",
+    "text": "I chased them four times over two weeks for an update and got nothing back. No email, no call, nothing. I only found out the job was delayed because I turned up in person. Terrible communication."
+  },
+  {
+    "id": "r-011",
+    "author": "Yasmin Bright",
+    "rating": 5,
+    "date": "2026-07-07",
+    "text": "Really lovely people to deal with. Patient with all my questions and never made me feel like I was wasting their time. The quality of the work speaks for itself."
+  },
+  {
+    "id": "r-012",
+    "author": "Nathan Cole",
+    "rating": 3,
+    "date": "2026-07-05",
+    "text": "Mixed experience. The end result was solid but getting there was harder than it needed to be. A few missed callbacks and I had to repeat information to different people."
+  },
+  {
+    "id": "r-013",
+    "author": "Ruth Ellingham",
+    "rating": 5,
+    "date": "2026-07-03",
+    "text": "Second time using them and just as good as the first. Turn up when they say they will, do what they say they'll do, charge what they quoted. It shouldn't be remarkable but it is."
+  },
+  {
+    "id": "r-014",
+    "author": "Devon Alvarez",
+    "rating": 4,
+    "date": "2026-07-01",
+    "text": "Very happy. Slightly pricier than the other quotes I got but you can see where the money goes. Would rather pay a bit more and have it done right."
+  },
+  {
+    "id": "r-015",
+    "author": "Helen Craddock",
+    "rating": 2,
+    "date": "2026-06-28",
+    "text": "The woman on the front desk was short with me and seemed irritated that I'd asked a question. It completely soured the experience. The actual service was fine but I won't be back after being spoken to like that."
+  },
+  {
+    "id": "r-016",
+    "author": "Idris Bamgbose",
+    "rating": 5,
+    "date": "2026-06-26",
+    "text": "Outstanding. They talked me out of the more expensive option because it wasn't what I actually needed. Saved me money and earned a customer for life."
+  },
+  {
+    "id": "r-017",
+    "author": "Chloe Dunbar",
+    "rating": 5,
+    "date": "2026-06-24",
+    "text": "Quick, friendly and reasonably priced. Booked online in about two minutes and got a text confirmation straight away. Everything just worked."
+  },
+  {
+    "id": "r-018",
+    "author": "Peter Nakamura",
+    "rating": 4,
+    "date": "2026-06-22",
+    "text": "Solid job, no complaints about the work. Would have given five stars but I had to ring twice to find out when they were coming."
+  },
+  {
+    "id": "r-019",
+    "author": "Georgia Whitlock",
+    "rating": 1,
+    "date": "2026-06-19",
+    "text": "Rescheduled on me twice at short notice, then arrived nearly three hours outside the window on the third attempt. Nobody called to warn me. I sat around all morning waiting."
+  },
+  {
+    "id": "r-020",
+    "author": "Ahmed Karimi",
+    "rating": 5,
+    "date": "2026-06-17",
+    "text": "Excellent all round. Clear quote up front, arrived on time, finished on time, invoice matched the quote exactly. Straightforward and honest."
+  },
+  {
+    "id": "r-021",
+    "author": "Lily Hargrave",
+    "rating": 5,
+    "date": "2026-06-15",
+    "text": "The team were brilliant with my elderly mum, really patient and kind. That matters more to me than anything else. Thank you."
+  },
+  {
+    "id": "r-022",
+    "author": "Sam Redfern",
+    "rating": 3,
+    "date": "2026-06-13",
+    "text": "It was fine. Nothing went wrong but nothing stood out either. Price was about what I expected. I'd probably shop around next time rather than automatically going back."
+  },
+  {
+    "id": "r-023",
+    "author": "Naomi Steadman",
+    "rating": 5,
+    "date": "2026-06-11",
+    "text": "Great value and genuinely nice people. They squeezed me in at short notice when I was in a bind and didn't charge extra for it."
+  },
+  {
+    "id": "r-024",
+    "author": "Callum Fitzgerald",
+    "rating": 4,
+    "date": "2026-06-09",
+    "text": "Very pleased with the outcome. Communication was good, staff were friendly. Only small gripe is that parking was a nightmare, though that's hardly their fault."
+  },
+  {
+    "id": "r-025",
+    "author": "Bianca Torres",
+    "rating": 2,
+    "date": "2026-06-06",
+    "text": "The finish wasn't up to standard. There were marks and rough edges that I had to point out, and it took another visit to put right. They did fix it, but I shouldn't have had to ask twice."
+  },
+  {
+    "id": "r-026",
+    "author": "Oliver Grantham",
+    "rating": 5,
+    "date": "2026-06-04",
+    "text": "Best experience I've had with any local business this year. Responsive, transparent about cost, and clearly proud of their work."
+  },
+  {
+    "id": "r-027",
+    "author": "Sofia Marchetti",
+    "rating": 5,
+    "date": "2026-06-02",
+    "text": "I was dreading this and they made it painless. Everything explained in plain English, no jargon, no pressure to spend more than I needed to."
+  },
+  {
+    "id": "r-028",
+    "author": "Jerome Baptiste",
+    "rating": 4,
+    "date": "2026-05-30",
+    "text": "Good, reliable service. Turned up when they said and did a tidy job. Would use them again for the same thing."
+  },
+  {
+    "id": "r-029",
+    "author": "Katie Vaughan",
+    "rating": 1,
+    "date": "2026-05-28",
+    "text": "Charged me for something I never agreed to and then argued with me about it on the phone. I had to send three emails before anyone would even look at the invoice properly. Left a very sour taste."
+  },
+  {
+    "id": "r-030",
+    "author": "Ronan Sheehy",
+    "rating": 5,
+    "date": "2026-05-26",
+    "text": "Really impressed. They sent photos of the work in progress so I could see what was happening while I was at work. Small touch, big difference."
+  },
+  {
+    "id": "r-031",
+    "author": "Meera Solanki",
+    "rating": 5,
+    "date": "2026-05-23",
+    "text": "Prompt, polite and thorough. The price was exactly as quoted and the whole thing was done in one visit. No notes, genuinely."
+  },
+  {
+    "id": "r-032",
+    "author": "Duncan Fairweather",
+    "rating": 3,
+    "date": "2026-05-21",
+    "text": "Perfectly acceptable but a bit disorganised. Two different people gave me two different timelines. Got there in the end and the result was fine."
+  },
+  {
+    "id": "r-033",
+    "author": "Tessa Lindqvist",
+    "rating": 5,
+    "date": "2026-05-19",
+    "text": "Wonderful service. Friendly team, fair price, and they checked in a week later to make sure everything was still working as it should. That follow-up meant a lot."
+  },
+  {
+    "id": "r-034",
+    "author": "Ade Falade",
+    "rating": 4,
+    "date": "2026-05-16",
+    "text": "Good quality work at a sensible price. Took a day longer than planned but they let me know in advance, which I appreciated."
+  },
+  {
+    "id": "r-035",
+    "author": "Hannah Prescott",
+    "rating": 5,
+    "date": "2026-05-14",
+    "text": "Couldn't ask for more. Easy to get hold of, quick to respond, and clearly knew what they were doing. Refreshing."
+  },
+  {
+    "id": "r-036",
+    "author": "Victor Lombardi",
+    "rating": 2,
+    "date": "2026-05-12",
+    "text": "Nobody told me the appointment had been moved. I found out when I called to confirm the morning of. If someone had just sent a text I wouldn't be writing this review."
+  },
+  {
+    "id": "r-037",
+    "author": "Aoife Brennan",
+    "rating": 5,
+    "date": "2026-05-09",
+    "text": "Lovely from first contact to finish. Answered my email within an hour on a Sunday. The work itself was neat and exactly what was agreed."
+  },
+  {
+    "id": "r-038",
+    "author": "Leon Ashworth",
+    "rating": 4,
+    "date": "2026-05-07",
+    "text": "Happy with it. Staff were friendly and the job was done properly. The invoice took a while to arrive which was slightly annoying for my records."
+  },
+  {
+    "id": "r-039",
+    "author": "Rosa Delgado",
+    "rating": 5,
+    "date": "2026-05-05",
+    "text": "Superb. They rearranged their schedule to help me out in an emergency and were completely upfront about what it would cost. Total professionals."
+  },
+  {
+    "id": "r-040",
+    "author": "Craig Ballantyne",
+    "rating": 3,
+    "date": "2026-05-02",
+    "text": "Average. The work was done to a reasonable standard but I had to chase for updates more than I'd like. Not bad, just not memorable."
+  },
+  {
+    "id": "r-041",
+    "author": "Zoe Attwater",
+    "rating": 5,
+    "date": "2026-04-29",
+    "text": "Really can't fault them. Punctual, tidy, polite, and the pricing was clear from the start. Exactly what you want."
+  },
+  {
+    "id": "r-042",
+    "author": "Ibrahim Diallo",
+    "rating": 5,
+    "date": "2026-04-26",
+    "text": "First class. They took the time to walk me through the options and the trade-offs instead of just pushing the priciest one. Trustworthy."
+  },
+  {
+    "id": "r-043",
+    "author": "Melissa Yorke",
+    "rating": 4,
+    "date": "2026-04-23",
+    "text": "Very good service. Everything went to plan and the team were pleasant to have around. Would happily recommend."
+  },
+  {
+    "id": "r-044",
+    "author": "Jonah Reinhardt",
+    "rating": 1,
+    "date": "2026-04-20",
+    "text": "Completely unreachable once they had my deposit. Voicemails ignored, emails ignored, and when I finally got through I was told my file had been 'missed'. Three weeks of silence is not acceptable."
+  },
+  {
+    "id": "r-045",
+    "author": "Anita Brightwell",
+    "rating": 5,
+    "date": "2026-04-17",
+    "text": "Brilliant. Quick to quote, quick to book, and the finished job is spot on. Communication was excellent the whole way through."
+  },
+  {
+    "id": "r-046",
+    "author": "Patrick Nwachukwu",
+    "rating": 5,
+    "date": "2026-04-13",
+    "text": "Great experience. Everything was explained clearly and there were no hidden costs at the end. I'd use them again in a heartbeat."
+  },
+  {
+    "id": "r-047",
+    "author": "Julia Kaminski",
+    "rating": 4,
+    "date": "2026-04-08",
+    "text": "Solid work and friendly staff. Slight delay getting started on the day but they made up the time and it didn't affect the result."
+  },
+  {
+    "id": "r-048",
+    "author": "Stuart Ferrier",
+    "rating": 5,
+    "date": "2026-03-30",
+    "text": "Exactly what I hoped for. Fair quote, no upselling, done on time. Really pleasant people to deal with too."
+  },
+  {
+    "id": "r-049",
+    "author": "Nadia Haddad",
+    "rating": 4,
+    "date": "2026-03-18",
+    "text": "Good all round. The result is great and the price was reasonable. Would have liked a bit more notice about the start time, but a minor point."
+  },
+  {
+    "id": "r-050",
+    "author": "Elliot Mensah",
+    "rating": 5,
+    "date": "2026-02-24",
+    "text": "Genuinely excellent. Responsive, honest about what was and wasn't necessary, and the quality of the work is obvious. Highly recommended."
+  }
+]

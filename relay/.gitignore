@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+
+# Never commit real API keys. .env.example is committed; .env.local is not.
+.env
+.env.local
+.env*.local
+
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
