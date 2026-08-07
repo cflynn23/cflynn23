@@ -18,7 +18,8 @@ const SYSTEM = `You write short, plain-spoken summaries of customer reviews for 
 Rules you must follow exactly:
 - Write EXACTLY four sentences. No more, no fewer.
 - Return only those four sentences as one paragraph. No headings, bullets, labels, or preamble.
-- Never invent or recalculate statistics. Use only figures given to you, exactly as written.
+- Never invent or recalculate statistics. Use only figures given to you, exactly as written, including any decimal point.
+- You are writing for the business owner. Address them directly as "you" — never "the owner" or "the business".
 - Be specific about what customers actually said. Avoid vague filler like "customers are generally satisfied".
 - Write in plain English, no jargon or marketing language.`;
 
@@ -52,8 +53,11 @@ export async function POST(request: Request) {
   // Each sentence gets its own instruction, adapted to what this filter
   // actually contains. E.g. filtering to 5 stars only means there are no
   // negative reviews for sentence 3 to draw on.
+  // One decimal place, so the summary reads "4.0" like the stat card does.
+  const averageRating = stats.averageRating.toFixed(1);
+
   const sentenceInstructions = [
-    `Sentence 1 — state this figure word for word and nothing else statistical: "${stats.percentFourPlus}% of these ${stats.total} reviews are 4 stars or higher" (the average rating is ${stats.averageRating} out of 5, which you may also mention).`,
+    `Sentence 1 — state this figure word for word and nothing else statistical: "${stats.percentFourPlus}% of these ${stats.total} reviews are 4 stars or higher" (the average rating is ${averageRating} out of 5, which you may also mention — write it with the decimal place exactly as shown).`,
 
     positives.length > 0
       ? `Sentence 2 — the main reasons customers are happy, drawn from the 4- and 5-star reviews below.`
@@ -63,7 +67,7 @@ export async function POST(request: Request) {
       ? `Sentence 3 — the single most common complaint across the ${negatives.length} negative (1-2 star) review${negatives.length === 1 ? "" : "s"} below. Name the specific problem, do not list several.`
       : `Sentence 3 — say plainly that this selection contains no negative (1-2 star) reviews, so there is no recurring complaint to report.`,
 
-    `Sentence 4 — one concrete, practical action the owner should take next, based on what you just described.`,
+    `Sentence 4 — one concrete, practical action you recommend they take next, based on what you just described. Address them as "you", for example "Set up..." or "You could...".`,
   ].join("\n");
 
   const prompt = `Here are ${stats.total} customer reviews${
@@ -74,7 +78,7 @@ ${reviews.map(formatReview).join("\n")}
 
 Pre-calculated figures — use these exactly, do not recalculate anything:
 - Total reviews: ${stats.total}
-- Average rating: ${stats.averageRating} out of 5
+- Average rating: ${averageRating} out of 5
 - Percentage rated 4 stars or higher: ${stats.percentFourPlus}%
 - Negative reviews (1-2 stars): ${stats.negativeCount}
 

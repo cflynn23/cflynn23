@@ -48,6 +48,27 @@ an API key.
 `.env.local` is deliberately excluded from git, so your key will never be committed or
 pushed anywhere. Never paste your key directly into a code file.
 
+### 2b. Add your business details (optional, but worth it)
+
+The same `.env.local` file has three optional settings underneath the key:
+
+```
+RELAY_BUSINESS_NAME=Flynn & Co
+RELAY_OWNER_NAME=Connor
+RELAY_CONTACT_METHOD=call or text me on 021 555 0123
+```
+
+Without these, a win-back draft ends with a vague "please get in touch". With them,
+it ends with a real way to reach you and your name underneath — which is the
+difference between a draft you have to edit and one you can post as-is.
+
+Write `RELAY_CONTACT_METHOD` exactly as you'd want it to appear in a public reply.
+The AI is explicitly told never to invent a phone number, email, or website, so
+anything you leave blank simply won't show up in the draft.
+
+These live in `.env.local` rather than a normal settings file so your phone number
+doesn't get committed to a public repository.
+
 ### 3. Start the app
 
 ```bash
@@ -120,6 +141,7 @@ relay/
     │   ├── types.ts          The ReviewProvider interface (the contract)
     │   └── sample.ts         Phase 1 implementation, reads the JSON file
     ├── actions/sink.ts       Where "something happened" events get recorded
+    ├── business.ts           Your business name / contact details, from .env.local
     ├── llm.ts                The only file that talks to the Anthropic API
     ├── stats.ts              All the arithmetic
     ├── filters.ts            Turns the star filter into provider filters
