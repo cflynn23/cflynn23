@@ -42,6 +42,14 @@ export default function Dashboard() {
         const data = await response.json();
         if (cancelled) return;
 
+        if (!response.ok) {
+          // e.g. a connected Google account whose token has expired.
+          setReviews([]);
+          setStats(EMPTY_STATS);
+          setLoadError(data.error ?? "Couldn't load reviews.");
+          return;
+        }
+
         setReviews(data.reviews);
         setStats(data.stats);
       } catch {

@@ -2,11 +2,11 @@ import rawReviews from "@/data/sample-reviews.json";
 import type { Review, ReviewFilters, ReviewProvider } from "./types";
 
 /**
- * Phase 1 provider: reads the bundled JSON file of fake Google-style reviews.
+ * Sample provider: reads the bundled JSON file of fake Google-style reviews.
+ * This is what runs until you connect a real Google Business Profile.
  *
- * This is the ONLY file in the app that touches sample-reviews.json. Everything
- * else goes through the ReviewProvider interface, so when the real Google
- * Business Profile connector lands we only change the export at the bottom.
+ * This is the ONLY file in the app that touches sample-reviews.json.
+ * Which provider is actually used is decided in ./index.ts.
  */
 export class SampleReviewProvider implements ReviewProvider {
   async getReviews(filters?: ReviewFilters): Promise<Review[]> {
@@ -18,9 +18,3 @@ export class SampleReviewProvider implements ReviewProvider {
       .sort((a, b) => b.date.localeCompare(a.date)); // newest first
   }
 }
-
-/**
- * The single instance the rest of the app imports.
- * Phase 2: change this line to `new GoogleBusinessProfileProvider(...)`.
- */
-export const reviewProvider: ReviewProvider = new SampleReviewProvider();

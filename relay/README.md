@@ -139,7 +139,9 @@ relay/
 └── lib/
     ├── providers/
     │   ├── types.ts          The ReviewProvider interface (the contract)
-    │   └── sample.ts         Phase 1 implementation, reads the JSON file
+    │   ├── index.ts          Picks which provider to use, from REVIEW_SOURCE
+    │   ├── sample.ts         Sample implementation, reads the JSON file
+    │   └── google.ts         Real Google Business Profile implementation
     ├── actions/sink.ts       Where "something happened" events get recorded
     ├── business.ts           Your business name / contact details, from .env.local
     ├── llm.ts                The only file that talks to the Anthropic API
@@ -152,8 +154,9 @@ Two design decisions worth knowing, because they're what makes Phase 2 easy:
 
 **Nothing reads the sample data directly.** Everything goes through the
 `ReviewProvider` interface in `lib/providers/types.ts`. `lib/providers/sample.ts` is the
-only file that has ever heard of `sample-reviews.json`. When the real Google connector
-is built, it implements the same interface and one line changes.
+only file that has ever heard of `sample-reviews.json`, and `google.ts` is the only one
+that has heard of Google. `lib/providers/index.ts` picks between them, and the rest of
+the app just imports `reviewProvider` and never knows which it got.
 
 **The AI never does arithmetic.** Every number you see — the average, the percentages,
 the counts — is calculated in `lib/stats.ts` and handed to Claude as a finished figure
@@ -164,6 +167,78 @@ them to do any.
 `app/api/`, which run on the server. The key is never sent to the browser.
 
 ---
+
+## Connecting Google (Phase 2)
+
+By default Relay runs on the bundled sample reviews. The code to read a real
+Google Business Profile is written and in place — but Google gates access, and
+that gate is the slow part.
+
+### Read this before you start
+
+**You need to manage a Business Profile.** Google's access application asks
+which listings you manage and what you'll do with the data. If you don't own or
+manage a verified listing, there's nothing to apply with. Manager access to
+someone else's listing is enough — you don't have to own the business.
+
+**Approval is not instant.** Google reviews these applications by hand and it
+has historically taken anywhere from a few days to several weeks. Apply early;
+everything else here takes an afternoon by comparison.
+
+**Reviews are on the old API.** Google split Business Profile into several new
+v1 APIs, but reviews were never moved — they're still only on the legacy v4
+`mybusiness.googleapis.com` endpoint. If you go looking in the new API reference
+for reviews, you won't find them. This is normal and catches everybody.
+
+### Steps
+
+1. **Create a Google Cloud project** at https://console.cloud.google.com.
+2. **Apply for API access** using the form linked from
+   https://developers.google.com/my-business/content/prereqs. You'll need your
+   Cloud project number and details of the listing you manage. Then wait.
+3. **Once approved, enable the APIs** in your Cloud project — the Google My
+   Business API (v4, for reviews) plus the Business Profile APIs.
+4. **Create OAuth credentials** (Credentials → Create credentials → OAuth client
+   ID → Desktop app). Note the client ID and client secret.
+5. **Get a refresh token.** Run through the OAuth consent flow once, asking for
+   the `https://www.googleapis.com/auth/business.manage` scope, and keep the
+   refresh token it returns. Google's OAuth Playground
+   (https://developers.google.com/oauthplayground) is the easiest way to do this
+   by hand — tick "Use your own OAuth credentials" and paste in yours.
+6. **Find your account and location ids.** Both are numbers. They appear in the
+   URLs of Google's API responses as `accounts/{accountId}/locations/{locationId}`.
+7. **Fill in `.env.local`** and set `REVIEW_SOURCE=google`:
+
+   ```
+   REVIEW_SOURCE=google
+   GOOGLE_CLIENT_ID=...
+   GOOGLE_CLIENT_SECRET=...
+   GOOGLE_REFRESH_TOKEN=...
+   GOOGLE_ACCOUNT_ID=...
+   GOOGLE_LOCATION_ID=...
+   ```
+
+8. **Restart the app.** Everything else — filters, stats, summaries, win-back
+   drafts — works identically on real reviews. Nothing else in the app knows or
+   cares where reviews came from.
+
+If it doesn't work, the terminal running the app has the real error. A `403`
+almost always means access hasn't been approved yet; a `404` almost always means
+the account or location id is wrong.
+
+### Checking the connector without a Google account
+
+The part most likely to break — translating Google's review format into Relay's
+— can be tested with no credentials at all:
+
+```bash
+npm run check:google
+```
+
+That runs the mapping over `data/google-sample-response.json`, which mirrors
+Google's real response shape including the awkward cases: word-based star
+ratings (`"FIVE"` rather than `5`), anonymous reviewers, star-only reviews with
+no written text, and ratings Google couldn't determine.
 
 ## What's deliberately not here yet
 

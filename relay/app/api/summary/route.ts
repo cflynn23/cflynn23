@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { reviewProvider } from "@/lib/providers/sample";
+import { reviewProvider } from "@/lib/providers";
 import { isNegative, type Review } from "@/lib/providers/types";
 import { filtersForStars, parseStars } from "@/lib/filters";
 import { computeStats } from "@/lib/stats";

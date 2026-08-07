@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { reviewProvider } from "@/lib/providers/sample";
+import { reviewProvider } from "@/lib/providers";
 import { isNegative } from "@/lib/providers/types";
 import { generateText, LlmError } from "@/lib/llm";
 import { actionSink } from "@/lib/actions/sink";
